@@ -1,0 +1,17 @@
+export type Commands =
+    | 'welcome'
+    | 'help'
+    | 'exit'
+    | 'clear'
+    | 'echo'
+    | 'history'
+    | 'identity'
+    | 'gui'
+    | 'about'
+    | 'education'
+    | 'experience'
+    | 'skills'
+    | 'projects'
+    | 'contact'
+    | 'email'
+    | 'resume';
