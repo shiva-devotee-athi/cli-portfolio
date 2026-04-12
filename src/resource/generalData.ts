@@ -2,45 +2,68 @@ import { GeneralData } from '../types/generalData';
 
 export const generalDataDB: GeneralData = {
     _id: 'b2a3641e-c426-498e-b3d0-326a2a740d14',
-    resume: 'https://shiva-devotee-athi.github.io/Vijayathiraj-Resume/assets/img/VijayResume-1.5.pdf',
+    resume: 'https://drive.google.com/file/d/1hpvqEdq3Ejxzef_-dRG6WIS_jYTz48ks/view?usp=sharing',
     banner: {
         header: 'Vijayathiraj S',
         description:
-            "Experienced frontend developer specializing and javascript delivering exceptional user experiences. let's collaborate on your next digital venture.",
+            "Hi! I'm Vijay Athiraj. a developer who thrives where design meets data. After years of perfecting the Frontend, I stepped into the Backend trenches to ensure seamless system continuity. Today, I leverage a deep stack including Node.js, Sequelize, and Cloud Infrastructure to build applications that are as powerful on the inside as they are beautiful on the outside.",
         image: 'public/uploads/vjshri-104032.jpg',
     },
     skill: [
         {
-            skills: ['JavaScript', 'HTML', 'CSS', 'TypeScript'],
+            skills: [
+                'HTML5',
+                'CSS3',
+                'JavaScript',
+                'TypeScript',
+                'React.js',
+                'Next.js',
+                'React Native*',
+                'Electron.js*',
+                'Redux',
+                'Tailwind CSS',
+                'Framer Motion',
+                'Jest*',
+            ],
+
             _id: '3b1e20e3-fc5f-479a-b92f-e31bf7879d1b',
-            skillTitle: 'Language',
+            skillTitle: 'Frontend',
         },
         {
-            skills: ['REST APIs', 'MongoDB', 'Mongoose'],
+            skills: ['Node.js', 'Nest.js', 'Express.js', 'JWT'],
             _id: '127f24e0-f319-4a66-8265-caa2566838b2',
-            skillTitle: 'Data',
+            skillTitle: 'Backend',
+        },
+        {
+            skills: ['MongoDB', 'Mongoose', 'Postgres SQL', 'Sequelize ORM'],
+            _id: 'cc4e7805-b607-48a0-9661-956a7db8e7f1',
+            skillTitle: 'Database',
         },
         {
             skills: [
-                'Tailwind CSS',
-                'Node JS',
-                'Next JS',
-                'Electron',
-                'React Native',
-                'Node',
+                'Git',
+                'GitHub',
+                'Docker*',
+                'AWS (EC2/S3/RDS)',
+                'Postman',
+                'Cpanel',
+                'Render',
+                'Apache Config',
             ],
-            _id: 'c8812db0-3a4c-41ff-9420-3f9418692d2b',
-            skillTitle: 'Frameworks',
-        },
-        {
-            skills: ['React JS', 'Redux JS'],
-            _id: 'cc4e7805-b607-48a0-9661-956a7db8e7f1',
-            skillTitle: 'Libraries',
-        },
-        {
-            skills: ['Git', 'Performance Optimization', 'VS Code'],
             _id: '589a99d7-69f9-4989-b624-1c1208cc69af',
-            skillTitle: 'Others',
+            skillTitle: 'DevOps',
+        },
+        {
+            skills: [
+                'Responsive Design',
+                'Cross-browser Compatibility',
+                'Performance Optimization',
+                'Architecture',
+                'Ubuntu',
+                'Windows',
+            ],
+            _id: '589a99d7-69f9-4989-b624-1c1208cc69af',
+            skillTitle: 'Fundamentals',
         },
     ],
     contact: {
@@ -55,7 +78,7 @@ export const generalDataDB: GeneralData = {
             {
                 _id: '21461309-6f53-42bc-aaaf-d2aa210a5870',
                 name: 'LinkedIn',
-                link: 'https://www.linkedin.com/mwlite/in/vijayathiraj-s-519966210',
+                link: 'https://www.linkedin.com/in/vijayathiraj/',
             },
             {
                 _id: 'f034c6ba-09fd-4b3f-9c93-6194209a493c',

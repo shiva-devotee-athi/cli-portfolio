@@ -1,1 +1,1 @@
-export const PORTFOLIO_URL = 'https://shiva-devotee-athi.github.io/vijayathiraj/';
+export const PORTFOLIO_URL = 'https://vijayathiraj.vercel.app';

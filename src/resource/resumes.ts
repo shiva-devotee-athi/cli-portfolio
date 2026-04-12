@@ -30,7 +30,7 @@ export const resumesDB: Resume[] = [
         organization: 'Azure Soft Tech Solutions',
         title: 'Software Associate',
         description:
-            'Joined as a frontend developer at Branex. I am building some excellent products (including govt projects) for our clients. The hard skills I used during working in this company were HTML, CSS & SCSS, Bootstrap & Tailwind CSS, JS & jQuery, and so on.',
+            'Joined as a frontend developer at Azure Soft Tech Solutions. I am building some excellent products (including govt projects) for our clients. The hard skills I used during working in this company were HTML, CSS & SCSS, Bootstrap & Tailwind CSS, JS & jQuery, and so on.',
         duration: {
             startedAt: '2022-08-01T00:00:00.000Z',
             endAt: '2023-02-01T00:00:00.000Z',

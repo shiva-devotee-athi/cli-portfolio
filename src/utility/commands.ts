@@ -132,7 +132,9 @@ export const commandDetails: {
         usage: 'aboutme',
         example: 'identity',
         action: async () => {
-            console.log('Passionate web developer skilled in HTML, CSS, JavaScript, Node.js, React.js, and Next.js. Dedicated to creating seamless and engaging user experiences through high-quality web solutions.');
+            console.log(
+                'Passionate web developer skilled in HTML, CSS, JavaScript, Node.js, React.js, and Next.js. Dedicated to creating seamless and engaging user experiences through high-quality web solutions.',
+            );
         },
     },
     gui: {
@@ -153,12 +155,13 @@ export const commandDetails: {
                 ``,
                 `I'm ${chalk.greenBright.bold(
                     'Vijayathiraj S',
-                )}, a ${chalk.bold('Front End Developer')} from `,
+                )}, a ${chalk.bold('Full Stack Developer')} from `,
                 `Chennai, Tamilnadu, India. Passionate web developer `,
-                `skilled in HTML, CSS, JavaScript, Node.js, `,
-                `React.js, and Next.js. Dedicated to creating `,
-                `seamless and engaging user experiences`,
-                `through high-quality web solutions. `,
+                `I am a Full Stack Developer with 4.1 years of professional experience in building scalable, high-performance web applications. My foundation is built on Logical Reasoning and Mathematics, which I translate into clean, efficient code across the entire MERN and NestJS ecosystem.`,
+                ``,
+                `While my expertise began in crafting pixel-perfect, responsive user interfaces, my recent experience has seen me step deep into the backend trenches. I specialize in architecting robust APIs, managing PostgreSQL and MongoDB databases, and streamlining deployments using AWS and Docker.`,
+                ``,
+                `I thrive in environments that require adaptability—whether it's leading a frontend transition or taking full ownership of server-side infrastructure. I don't just write code; I build seamless digital experiences that are as powerful on the inside as they are beautiful on the outside.`,
                 ``,
                 `Let's talk!`,
             ].join('\n');
@@ -199,21 +202,30 @@ export const commandDetails: {
         action: async () => {
             console.log('\nMy Skills:');
             console.log(
-                `Languages: HTML, JavaScript, ${chalk.blueBright.bold(
-                    'TypeScript',
-                )}`,
+                `Frontend: 'HTML5', 'CSS3', 'JavaScript', ${chalk.blueBright.bold('TypeScript')}, ${chalk.blueBright.bold('React.js')}, ${chalk.blueBright.bold('Next.js')}, 'React Native*', 'Electron.js*', 'Redux', 'Tailwind CSS', 'Framer Motion', 'Jest*',`,
             );
             console.log(
-                `Frameworks: ${chalk.blueBright.bold(
-                    'React',
+                `Backend: ${chalk.blueBright.bold(
+                    'Node.js',
+                )}, ${chalk.blueBright.bold('Nest.js')}, Express.js, JWT `,
+            );
+            console.log(
+                `Database: ${chalk.blueBright.bold(
+                    'MongoDB',
                 )}, ${chalk.blueBright.bold(
-                    'Next',
-                )}, Tailwind CSS, React Native, Electron `,
+                    'Mongoose',
+                )}, Postgres SQL, Sequelize ORM `,
             );
             console.log(
-                `Others: ${chalk.blueBright.bold('Node')}, Express, MongoDB`,
+                `DevOps: ${chalk.blueBright.bold(
+                    'Git',
+                )}, ${chalk.blueBright.bold(
+                    'GitHub',
+                )}, Docker*, AWS (EC2/S3/RDS), Postman, Cpanel, Render, Apache Config `,
             );
-            console.log(`Tools: Git, GitHub, Figma`);
+            console.log(
+                `Fundamentals: 'Responsive Design', 'Cross-browser Compatibility', 'Performance Optimization', 'Architecture', 'Ubuntu', 'Windows',`,
+            );
         },
     },
     projects: {
